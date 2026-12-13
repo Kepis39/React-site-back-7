@@ -1,0 +1,123 @@
+@use '../../style.scss' as lm;
+.sect6{
+  width: 99.2vw;
+  height: 120vh;
+  background-color: #0B0E11;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .big_container {
+       width: 78vw;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+    .left_container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2vh;
+        .verh_foto{
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            position: relative;
+            left: 10vh;
+         img:nth-child(1) {
+          --cut: 67px;
+            clip-path: polygon(
+                0 0,
+                100% 0,
+                100% calc(100% - var(--cut)),
+                calc(100% - var(--cut)) 100%,
+                0 100%
+            );
+        }
+        img:nth-child(2){
+            z-index: 1;
+            position: relative;
+            top: 13vh;
+           right: 7vh;
+        }
+        img:nth-child(3) {
+            width: 22vw;
+             position: relative;
+            left: 1.8vh;
+            transform: translateX(-22vh);
+            --cut: 99px;
+            clip-path: polygon(
+                0 0,
+                calc(100% - var(--cut)) 0,
+                100% var(--cut),
+                100% 100%,
+                0 100%
+            );
+        }
+    }
+    .niz {
+        display: flex;
+        align-items: flex-end;
+        img:nth-child(1) {
+            z-index: 2;
+            transform: translateZ(0);
+             --cut: 85px;
+            clip-path: polygon(
+            var(--cut) 0,
+            100% 0,
+            100% 100%,
+            0 100%,
+            0 var(--cut)
+            );
+        }
+        img:nth-child(2) {
+            z-index: 1;
+            position: relative;
+            top: 10vh;
+             transform: translateX(-84vh);
+        }
+      }
+    }
+    .right_container{
+       height: 50vh;
+        .card {
+        width: 442px;
+        height: 70vh;
+        display: flex;
+        flex-direction: column;
+        justify-content:center;
+        align-items: flex-start;
+        gap: 10vh;
+        z-index: 1;
+        position: relative;
+        right: 23vh;
+        background-color: white;
+        z-index: 2;
+        .verh{
+            position: relative;
+            left: 5vh;
+        }
+       .menu {
+        @include lm.menu(23vw,100%);
+        .item {
+           @include lm.menu-item(20vw,100%);
+            .top {
+              @include lm.menu-top(100%,100%);
+            .title {
+              @include lm.menu-title(100%,100%);
+            }
+            .dots {
+                @include lm.menu-dots(100%,100%);
+            }
+            .price {
+                 @include lm.menu-price(100%,100%);
+            }
+            }
+            .description {
+            @include lm.menu-description(100%,100%);
+            }
+        }
+       }
+     }
+   }
+  }     
+}

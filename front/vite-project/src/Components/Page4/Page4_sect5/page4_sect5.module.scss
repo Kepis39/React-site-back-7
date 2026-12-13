@@ -1,0 +1,34 @@
+.sect5 {
+  width: 99.2vw;
+  height: 22vh;
+  background-color: #16181A;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .container {
+    width: 82vw;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .item {
+      width: 20%;
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-right: 1px solid rgba(255, 255, 255, 0.18);
+      &:last-child {border-right: none;}
+      img {transition: opacity 0.3s ease; }
+      &:hover img {
+        opacity: 0.8;  
+        filter: drop-shadow(0 100px 0 #E0B973);
+        transform: translateY(-100px);
+    }
+      
+    }
+  }
+}

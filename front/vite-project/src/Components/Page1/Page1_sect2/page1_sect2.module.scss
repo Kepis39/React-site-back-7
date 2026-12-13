@@ -1,0 +1,83 @@
+.sect2{
+     width: 99.2vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0B0E11;
+    .big_container{
+        display: flex;
+        flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10vh;
+        .top_container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            h2{
+                font-size: 40px;
+                color: white;
+            }
+        }
+        .blocki_container{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+           gap: 5vh;
+           .block{
+            width: 570px;
+            height: 20vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 4vh;
+            background-color: #0D1518;
+             $cut: 24px;
+             clip-path: polygon(
+                $cut 0,
+                100% 0,
+                100% calc(100% - #{$cut}),
+                calc(100% - #{$cut}) 100%,
+                0 100%,
+                0 $cut
+            );
+            &:nth-child(1),
+            &:nth-child(4) {
+                clip-path: polygon(
+                    24px 0,
+                    100% 0,
+                    100% calc(100% - 24px),
+                    calc(100% - 24px) 100%,
+                    0 100%,
+                    0 24px
+                    );
+                }
+                &:nth-child(2),
+                &:nth-child(3) {
+                    clip-path: polygon(
+                    0 0,
+                    calc(100% - 24px) 0,
+                    100% 24px,
+                    100% 100%,
+                    24px 100%,
+                    0 calc(100% - 24px)
+                    );
+                }
+                .left{
+                    height: 10vh;
+                }
+                .right{
+                    p{
+                        color: #E3C08D;
+                        font-size: 23px;
+                    }
+                    p:nth-child(2){
+                        color: #808080;
+                        font-size: 17px;
+                    }
+                }
+           }
+        }
+    }
+}

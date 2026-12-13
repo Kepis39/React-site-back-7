@@ -1,0 +1,32 @@
+.sect7{
+    width: 99.2vw;
+  height: 109vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    180deg,
+    #141517 0%,
+    #7b7c7e 24%,
+    #343537 56%,
+    #2b2c2e 100%
+  );
+  .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10vh;
+    .verh{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 3vh;
+        h2{
+            color: white;
+            font-size: 36px;
+        }
+    }
+  }
+}

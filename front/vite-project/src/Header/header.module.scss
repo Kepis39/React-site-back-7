@@ -1,0 +1,47 @@
+@use '../Components/style.scss' as lm;
+header{
+   @extend %base-style;
+   height: 10vh; 
+     nav{
+    @include lm.nav-style(80vw, 2vh);  
+    img{
+      height: 7vh;
+    }
+         ul{
+           @include lm.ul-style(50vw, 2vh);
+           list-style: none;
+           a{
+            display: inline-block;
+            text-decoration: none;
+            color: #000000;
+           }
+           .active{
+            color: #A26100;
+             text-decoration:underline;
+             text-underline-offset: 8px;
+             text-decoration-thickness: 2px;
+            
+           }
+           a:hover{
+            color: #A26100;
+            text-decoration:underline;
+             text-underline-offset: 8px;
+             text-decoration-thickness: 2px;
+           
+           }
+         }    
+    }
+     &.light {
+    nav ul {
+      li,
+      a {
+        color: #ffffff;
+      }
+
+      .active,
+      a:hover {
+        color: #E0B973;
+      }
+    }
+  }
+}

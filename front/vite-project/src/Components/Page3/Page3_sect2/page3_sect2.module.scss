@@ -1,0 +1,108 @@
+.sect2 {
+  width: 99.2vw;
+  height: 105vh;
+  background-color: #0B0E11;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .big_container {
+    width: 78vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6vh;
+
+    .top {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .titleBlock {
+        width: 30vw;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5vh;
+
+        img {
+          height: 3vh;
+          object-fit: contain;
+        }
+
+        h2 {
+          font-size: 36px;
+          font-weight: 700;
+          line-height: 1.25;
+          color: #ffffff;
+        }
+      }
+
+      p {
+        width: 36vw;
+        font-size: 16px;
+        line-height: 1.7;
+        color: #8C9195;
+      }
+    }
+
+    .media {
+      width: 100%;
+      height: 52vh;
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-end;
+
+      img:nth-child(1) {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        flex-shrink: 0;
+        z-index: 2;
+        transform: translateZ(0);
+        --cut: 56px;
+        clip-path: polygon(
+          0 0,
+          calc(100% - var(--cut)) 0,
+          100% var(--cut),
+          100% 100%,
+          0 100%
+        );
+      }
+
+      img:nth-child(2) {
+        width: 9vw;
+        height: auto;
+        flex-shrink: 0;
+        z-index: 1;
+        transform: translate(-80vw, 3vh);
+      }
+    }
+
+    .stats {
+      width: 34vw;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .statItem {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1vh;
+
+        h3 {
+          font-size: 56px;
+          font-weight: 700;
+          color: #E0B973;
+        }
+
+        p {
+          font-size: 23px;
+          color: #ffffff;
+        }
+      }
+    }
+  }
+}

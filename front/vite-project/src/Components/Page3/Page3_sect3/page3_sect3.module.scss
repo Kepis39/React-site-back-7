@@ -1,0 +1,132 @@
+.sect3 {
+  width: 99.2vw;
+  height: 92vh;
+  background-color: #0D1518;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .big_container {
+    width: 82vw;
+    height: 76vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    .left {
+      width: 44vw;
+      height: 62vh;
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-end;
+
+      .block {
+        width: 636px;
+        height: 55vh;
+        flex-shrink: 0;
+        background-color: #C4C4C4;
+        z-index: 2;
+        transform: translateZ(0);
+        --cut: 56px;
+        clip-path: polygon(
+          0 0,
+          100% 0,
+          100% 100%,
+          var(--cut) 100%,
+          0 calc(100% - var(--cut))
+        );
+      }
+
+      img {
+        width: 8vw;
+        height: auto;
+        flex-shrink: 0;
+        z-index: 1;
+        transform: translate(-39vw, 7vh);
+      }
+    }
+
+    .right {
+      width: 52vw;
+      height: 66vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: flex-start;
+      z-index: 3;
+      transform: translateX(-10vw);
+
+      .top {
+        width: 100%;
+        height: 28vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        img:nth-child(1) {
+          width: 3vw;
+          height: auto;
+          object-fit: contain;
+          transform: translate(6vw, 17vh);
+        }
+
+        img:nth-child(2) {
+          width: 9vw;
+          height: auto;
+          object-fit: contain;
+          transform: translate(18.3vw, -7.8vh);
+        }
+      }
+
+      .card {
+        width: 40vw;
+        height: 46vh;
+        background-color: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       
+        --cut: 48px;
+        clip-path: polygon(
+          0 0,
+          calc(100% - var(--cut)) 0,
+          100% var(--cut),
+          100% 100%,
+          0 100%
+        );
+
+        .content {
+          width: 32vw;
+          height: 34vh;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          align-items: flex-start;
+
+          img {
+            height: 3vh;
+            object-fit: contain;
+          }
+
+          h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #161616;
+          }
+
+          p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #8C9195;
+
+            &:last-child {
+              font-size: 14px;
+              font-weight: 500;
+              color: #E0B973;
+            }
+          }
+        }
+      }
+    }
+  }
+}

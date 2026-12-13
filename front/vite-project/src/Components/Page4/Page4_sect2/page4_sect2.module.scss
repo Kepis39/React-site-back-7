@@ -1,0 +1,198 @@
+.sect2 {
+  width: 99.2vw;
+  height: 92vh;
+  background-color: #0B0E11;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .big_container {
+    width: 78vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .left {
+      width: 32vw;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2.5vh;
+
+      > img {
+        height: 3.2vh;
+        object-fit: contain;
+      }
+
+      h2 {
+        font-size: 36px;
+        font-weight: 700;
+        color: #ffffff;
+      }
+
+      > p {
+        font-size: 13px;
+        line-height: 1.7;
+        color: #8C9195;
+      }
+
+      .contactsList {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 2.8vh;
+
+        .contactItem {
+          display: flex;
+          align-items: center;
+          gap: 1.4vw;
+
+          .iconCircle {
+            width: 3.2vw;
+            height: 3.2vw;
+            border-radius: 50%;
+            background-color: #E5BE82;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+
+            img {
+              width: 1.2vw;
+              height: 1.2vw;
+              object-fit: contain;
+            }
+          }
+
+          .contactText {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5vh;
+
+            h3 {
+              font-size: 17px;
+              font-weight: 600;
+              color: #ffffff;
+            }
+
+            p {
+              font-size: 12px;
+              color: #8C9195;
+            }
+          }
+        }
+      }
+    }
+
+    .right {
+      width: 34vw;
+      height: 70vh;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+
+      .formBox {
+        width: 33vw;
+        height: 70vh;
+        background-color: #E3BA7A;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+        z-index: 2;
+        transform: translateZ(0);
+        --cut: 54px;
+        clip-path: polygon(
+          0 0,
+          calc(100% - var(--cut)) 0,
+          100% var(--cut),
+          100% 100%,
+          0 100%
+        );
+
+        .formInner {
+          width: 26vw;
+          height: 58vh;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          align-items: center;
+
+          h3 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #ffffff;
+          }
+
+          .fields {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 1.6vh;
+
+            input,
+            textarea {
+              width: 100%;
+              background: transparent;
+              border: 1px solid rgba(255, 255, 255, 0.65);
+              color: #ffffff;
+              font-size: 13px;
+              text-indent: 1vw;
+              outline: none;
+
+              &::placeholder {
+                color: rgba(255, 255, 255, 0.85);
+              }
+            }
+
+            input {
+              height: 4.8vh;
+            }
+
+            textarea {
+              height: 17vh;
+              line-height: 4.2vh;
+              resize: none;
+            }
+
+            .row {
+              width: 100%;
+              display: flex;
+              justify-content: space-between;
+              gap: 1vw;
+            }
+          }
+
+          .btn {
+            width: 12vw;
+            height: 5.5vh;
+            background-color: #ffffff;
+            border: none;
+            color: #E3BA7A;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            cursor: pointer;
+
+            &:hover {
+              opacity: 0.9;
+            }
+          }
+
+          p {
+            font-size: 13px;
+            color: #ffffff;
+          }
+        }
+      }
+
+      > img {
+        width: 8vw;
+        height: auto;
+        flex-shrink: 0;
+        z-index: 1;
+        transform: translate(-3.5vw, 4vh);
+      }
+    }
+  }
+}

@@ -1,0 +1,92 @@
+.sect5 {
+  width: 99.2vw;
+  height: 76vh;
+  background-color: #0D1518;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .big_container {
+    width: 99.2vw;
+    height: 60vh;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+
+    .zagolovok {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 2vh;
+
+      h2 {
+        color: white;
+        font-size: 36px;
+      }
+    }
+
+    .swipper_block {
+      width: 75vw;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      .mySwiper {
+        width: 75vw;
+        height: 26vh;
+        --swiper-navigation-color: #ffffff;
+        --swiper-navigation-size: 24px;
+        --swiper-navigation-top-offset: 3vh;
+
+        .block {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          align-items: center;
+          text-align: center;
+
+          .container {
+            width: 48vw;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            gap: 5vh;
+
+            .socseti {
+              width: 30vw;
+              p{
+              color: #d1d5d8;
+              font-size: 16px;
+              line-height: 1.6;
+              text-align: center;
+              }
+              
+            }
+          }
+
+          .slovo {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 2.5vh;
+
+            img {
+              width: 2.5vw;
+            }
+
+            h2 {
+              color: white;
+              font-size: 18px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

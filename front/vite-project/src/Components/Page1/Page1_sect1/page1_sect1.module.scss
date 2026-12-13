@@ -1,0 +1,38 @@
+.sect1{
+     width: 99.2vw;
+    height: 100vh;
+    background-image: url('../../../assets/HRO.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    .big_container{
+        width: 90vw;
+        height: 80vh;
+        display: flex;
+        justify-content:space-around;
+        align-items: center;
+        .left{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+           
+            h1{
+                font-size: 60px;
+            }
+            p{
+                font-size: 18px;
+                line-height: 1.5;
+                color: #808080;
+            }
+            button{
+                width: 210px;
+                height: 6vh;
+                background-color: #A26100;
+                border: none;
+                color: white;
+                &:active {
+                 filter: brightness(0.8);
+                }
+            } 
+        }
+    }
+}

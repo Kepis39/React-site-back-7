@@ -1,0 +1,102 @@
+.sect3{
+     width: 99.2vw;
+    height: 127vh;
+    background-color:#0D1518;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .big_container{
+        width: 77vw;
+        height: 40vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        .left{
+            display: flex;
+            justify-content: space-around;
+            gap: 3vh;
+            .l{
+                 img{
+                --cut: 72px;
+                clip-path: polygon(
+                    0 0,
+                    calc(100% - var(--cut)) 0,
+                    100% var(--cut),
+                    100% 100%,
+                    0 100%
+                );
+               }
+            }
+            .r{
+               position: relative;
+               bottom: 10vh;
+               img{
+               --cut: 72px;
+               clip-path: polygon(
+                    0 0,
+                    100% 0,
+                    100% 100%,
+                    var(--cut) 100%,
+                    0 calc(100% - var(--cut))
+                );
+            }
+         }
+        }
+        .right{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+             position: relative;
+             top: 23vh;
+             right: 15vh;
+            .block{
+                width: 570px;
+                height: 38vh;
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                z-index: 1;
+                background-color: white;
+                --cut: 72px;
+                clip-path: polygon(
+                    0 0,
+                    calc(100% - var(--cut)) 0,
+                    100% var(--cut),
+                    100% 100%,
+                    0 100%
+                );
+                .soder{
+                position: relative;
+                left: 3vh;
+                 display: flex;
+                justify-content: center;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 3vh;
+                h2{
+                    font-size: 30px;
+                }
+                p{
+                  color: #808080;
+                  font-size: 17px;
+                  line-height: 1.5;
+                }
+                button{
+                    width: 14vh;
+                    display: flex;
+                    justify-content: space-around;
+                    align-items: center;
+                    border: none;
+                    background: none;
+                    color: #D7B686;
+                }
+                }
+            }
+            .niz{
+                position: relative;
+                left: 30vh;
+                bottom: 16vh;
+            }
+        }
+    }
+}
