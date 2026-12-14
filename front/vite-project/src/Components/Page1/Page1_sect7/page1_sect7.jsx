@@ -24,15 +24,13 @@ export default function Page1_sect7() {
       const data = await res.json()
 
       if (!res.ok) {
-        setStatus({ type: 'error', text: data.error || 'Не удалось забронировать' })
+        setStatus(data.error || 'Ошибка запроса')
         return
       }
 
-      setStatus({ type: 'success', text: `Бронь #${data.booking.id} создана для ${data.booking.customer_name}!` })
-      setName('')
-      setPhone('')
+      setStatus(data.message)
     } catch {
-      setStatus({ type: 'error', text: 'Не удалось связаться с сервером' })
+      setStatus('Не удалось связаться с сервером')
     }
   }
 
@@ -40,14 +38,14 @@ export default function Page1_sect7() {
     <section className={classes.sect}>
       <div className={classes.big_container}>
         <div className={classes.left}>
-          <img src={Photo.Reservation}/>
-          <h2>Fell Happiness by Making<br/>
-           a Reservation</h2>
-          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem <br/>            
-          accusantium doloremque laudantium, totam rem aperiam,<br/>             
-          eaque ipsa quae ab illo inventore veritatis et quasi <br/>    
-          architectoerror sit voluptatem accusantium doloremque<br/>             
-          laudantium  ab illo inventore veritatis et quasi </p>
+          <p>Reservation</p>
+          <h2>Fell Happiness by Making a Reservation</h2>
+          <p>
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque
+            laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
+            architectoerror sit voluptatem accusantium doloremque laudantium ab illo inventore
+            veritatis et quasi
+          </p>
         </div>
 
         <form className={classes.formBox} onSubmit={handleSubmit}>
@@ -99,7 +97,7 @@ export default function Page1_sect7() {
               BOOK NOW
             </button>
 
-            {status && <p>{status.text}</p>}
+            {status && <p>{status}</p>}
           </div>
         </form>
       </div>
