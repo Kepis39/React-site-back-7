@@ -41,10 +41,11 @@ export default function Page1_sect7() {
           <p>Reservation</p>
           <h2>Fell Happiness by Making a Reservation</h2>
           <p>
-            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque
-            laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
-            architectoerror sit voluptatem accusantium doloremque laudantium ab illo inventore
-            veritatis et quasi
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem<br/>
+            accusantium doloremque laudantium, totam rem aperiam,<br/>
+            eaque ipsa quae ab illo inventore veritatis et quasi<br/>
+            architectoerror sit voluptatem accusantium doloremque<br/> 
+            laudantium ab illo inventore veritatis et quasi
           </p>
         </div>
 
