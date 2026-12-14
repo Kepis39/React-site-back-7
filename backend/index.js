@@ -62,17 +62,26 @@ app.post('/api/bookings', async (req, res) => {
     return res.status(400).json({ error: 'Заполните все поля' })
   }
 
-  const guestsCount = parseInt(guests, 10) || 1
-  const [day, month, year] = date.split('/')
-  const formattedDate = `${year}-${month}-${day}`
-  const formattedTime = time.replace('.', ':').replace(/\s*(AM|PM)/i, '').trim()
-
   try {
-    const result = await pool.query(
-      `INSERT INTO bookings (customer_name, phone, guests_count, booking_date, booking_time)
-       VALUES ($1, $2, $3, $4, $5)
-       RETURNING *`,
-      [name.trim(), phone.trim(), guestsCount, formattedDate, formattedTime]
+    let result = await pool.query(
+      'SELECT * FROM bookings WHERE customer_name = $1 AND phone = $2 LIMIT 1',
+      [name, phone]
+    )
+
+    if (result.rows.length > 0) {
+      return res.json({
+        message: `С возвращением, ${result.rows[0].customer_name}!`,
+        booking: result.rows[0],
+      })
+    }
+
+    const [day, month, year] = date.split('/')
+    const formattedDate = `${year}-${month}-${day}`
+    const formattedTime = time.replace('.', ':').slice(0, 5)
+
+    result = await pool.query(
+      'INSERT INTO bookings (customer_name, phone, guests_count, booking_date, booking_time) VALUES ($1, $2, $3, $4, $5) RETURNING *',
+      [name, phone, parseInt(guests) || 1, formattedDate, formattedTime]
     )
 
     res.status(201).json({
